@@ -6,198 +6,153 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title><%: Page.Title %> - Thư Viện DTU</title>
-    
-    <!-- Bootstrap CSS -->
+
+    <!-- Bootstrap & FontAwesome -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <!-- Font Awesome -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
-    <!-- Custom CSS -->
+
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f8f9fa;
         }
-        
-        .navbar-brand {
-            font-weight: bold;
-            font-size: 1.5rem;
-        }
-        
+
         .navbar-custom {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             box-shadow: 0 2px 4px rgba(0,0,0,.1);
         }
-        
-        .navbar-custom .navbar-nav .nav-link {
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: white !important;
+        }
+
+        .navbar-custom .nav-link {
             color: white !important;
             font-weight: 500;
             margin: 0 10px;
             transition: all 0.3s ease;
         }
-        
-        .navbar-custom .navbar-nav .nav-link:hover {
-            color: #ffc107 !important;
-            transform: translateY(-2px);
+
+            .navbar-custom .nav-link:hover {
+                color: #ffc107 !important;
+                transform: translateY(-2px);
+            }
+
+        .main-content {
+            min-height: calc(100vh - 140px);
+            padding: 20px 0;
         }
-        
-        .navbar-custom .navbar-brand {
-            color: white !important;
-        }
-        
+
         .footer {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
             text-align: center;
             padding: 20px 0;
-            margin-top: auto;
-        }
-        
-        .main-content {
-            min-height: calc(100vh - 140px);
-            padding: 20px 0;
-        }
-        
-        .card {
-            border: none;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
-        }
-        
-        .card:hover {
-            transform: translateY(-5px);
-        }
-        
-        .btn-primary {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border: none;
-            font-weight: 500;
-        }
-        
-        .btn-primary:hover {
-            background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
         }
     </style>
-    
-    <asp:ContentPlaceHolder ID="head" runat="server">
-    </asp:ContentPlaceHolder>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
 </head>
 <body>
     <form id="form1" runat="server">
-        <!-- Navigation -->
         <nav class="navbar navbar-expand-lg navbar-custom">
             <div class="container">
                 <a class="navbar-brand" href="TrangChu.aspx">
                     <i class="fas fa-book-open me-2"></i>Thư Viện DTU
                 </a>
-                
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                
+
                 <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav me-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="TrangChu.aspx">
-                                <i class="fas fa-home me-1"></i>Trang Chủ
-                            </a>
+                    <!-- MENU THỦ THƯ -->
+                    <ul class="navbar-nav me-auto" id="pnlThuThu" runat="server">
+                        <li class="nav-item" id="menuTrangChu" runat="server">
+                            <a class="nav-link" href="TrangChu.aspx"><i class="fas fa-home me-1"></i>Trang Chủ</a>
                         </li>
-                        <li class="nav-item dropdown">
+                        <li class="nav-item dropdown" id="menuSach" runat="server">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
                                 <i class="fas fa-book me-1"></i>Sách
                             </a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="DanhSachSach.aspx">Danh Sách Sách</a></li>
-                                <li><a class="dropdown-item" href="ThemSach.aspx">Thêm Sách</a></li>
-                                <li><a class="dropdown-item" href="TheLoai.aspx">Thể Loại</a></li>
+                                <li><a class="dropdown-item" href="DanhSachSach.aspx">Danh Sách Sách</a></li>                   
+                                <li><a class="dropdown-item" href="TheLoaiSach.aspx">Thể Loại</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item dropdown">
+                        <li class="nav-item dropdown" id="menuDocGia" runat="server">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
                                 <i class="fas fa-users me-1"></i>Độc Giả
                             </a>
                             <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="DanhSachDocGia.aspx">Danh Sách Độc Giả</a></li>
-                                <li><a class="dropdown-item" href="ThemDocGia.aspx">Thêm Độc Giả</a></li>
+                               
                             </ul>
                         </li>
-                        <li class="nav-item dropdown">
+                        <li class="nav-item dropdown" id="menuMuonTra" runat="server">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
                                 <i class="fas fa-clipboard-list me-1"></i>Mượn Trả
                             </a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="MuonSach.aspx">Mượn Sách</a></li>
-                                <li><a class="dropdown-item" href="TraSach.aspx">Trả Sách</a></li>
+                                
                                 <li><a class="dropdown-item" href="DanhSachMuon.aspx">Danh Sách Mượn</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="ThongKe.aspx">
-                                <i class="fas fa-chart-bar me-1"></i>Thống Kê
-                            </a>
+                        <li class="nav-item" id="menuThongKe" runat="server">
+                            <a class="nav-link" href="ThongKe.aspx"><i class="fas fa-chart-bar me-1"></i>Thống Kê</a>
                         </li>
                     </ul>
-                    
-                    <ul class="navbar-nav">
+
+                    <!-- MENU ĐĂNG NHẬP/ĐĂNG KÝ -->
+                    <ul class="navbar-nav ms-auto" id="pnlDangNhapDangKy" runat="server">
+                        <li class="nav-item"><a class="nav-link" href="DangKy.aspx"><i class="fas fa-user-plus me-1"></i>Đăng Ký</a></li>
+                        <li class="nav-item"><a class="nav-link" href="DangNhap.aspx"><i class="fas fa-sign-in-alt me-1"></i>Đăng Nhập</a></li>
+                    </ul>
+
+                    <!-- MENU ĐỘC GIẢ -->
+                    <ul class="navbar-nav" id="pnlDocGiaLinks" runat="server">
                         <li class="nav-item">
-                            <a class="nav-link" href="DangKy.aspx">
-                                <i class="fas fa-user-plus me-1"></i>Đăng Ký
-                            </a>
+                            <a class="nav-link" href="QuanLyThongTinCaNhan.aspx"><i class="fas fa-id-card me-1"></i>Quản lý thông tin cá nhân</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="DangNhap.aspx">
-                                <i class="fas fa-sign-in-alt me-1"></i>Đăng Nhập
-                            </a>
+                            <a class="nav-link" href="LichSuMuon.aspx"><i class="fas fa-history me-1"></i>Xem lịch sử mượn trả</a>
+                        </li>
+                    </ul>
+
+                    <!-- USER STATUS (Tên + Đăng Xuất) -->
+                    <ul class="navbar-nav ms-auto" id="pnlUserStatus" runat="server">
+                        <li class="nav-item">
+                            <span class="nav-link disabled">
+                                <i class="fas fa-user-circle me-1"></i>
+                                <asp:Label ID="lblHoTenDocGia" runat="server" Text="Tên Độc Giả"></asp:Label>
+                            </span>
+                        </li>
+                        <li class="nav-item">
+                            <asp:LinkButton ID="btnDangXuat" runat="server" CssClass="nav-link" OnClick="btnDangXuat_Click">
+                                <i class="fas fa-sign-out-alt me-1"></i>Đăng Xuất
+                            </asp:LinkButton>
                         </li>
                     </ul>
                 </div>
             </div>
         </nav>
 
-        <!-- Main Content -->
+        <!-- MAIN CONTENT -->
         <div class="main-content">
             <div class="container">
-                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
-                </asp:ContentPlaceHolder>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
             </div>
         </div>
 
-        <!-- Footer -->
+        <!-- FOOTER -->
         <footer class="footer">
             <div class="container">
-                <div class="row">
-                    <div class="col-md-6">
-                        <p class="mb-0">© 2024 Thư Viện DTU. All rights reserved.</p>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="social-links">
-                            <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
-                            <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
-                            <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
-                            <a href="#" class="text-white"><i class="fab fa-linkedin"></i></a>
-                        </div>
-                    </div>
-                </div>
+                <p class="mb-0">© 2024 Thư Viện DTU. All rights reserved.</p>
             </div>
         </footer>
     </form>
 
-    <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom JavaScript -->
-    <script>
-        // Highlight active menu
-        document.addEventListener('DOMContentLoaded', function() {
-            var currentPage = window.location.pathname.split('/').pop();
-            var navLinks = document.querySelectorAll('.navbar-nav .nav-link');
-            
-            navLinks.forEach(function(link) {
-                if (link.getAttribute('href') === currentPage) {
-                    link.classList.add('active');
-                }
-            });
-        });
-    </script>
 </body>
 </html>

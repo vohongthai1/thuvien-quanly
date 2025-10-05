@@ -88,9 +88,14 @@
                                 <span class="book-price"><%# String.Format("{0:N0} VNĐ", Eval("Gia")) %></span>
                                 <small class="text-muted">Còn: <%# Eval("SoLuong") %></small>
                             </div>
-                            <button type="button" class="btn btn-primary btn-sm mt-2 w-100">
-                                <i class="fas fa-eye"></i> Xem Chi Tiết
-                            </button>
+                            <asp:Button ID="btnXemChiTiet" 
+            runat="server" 
+            Text="Xem Chi Tiết" 
+            CssClass="btn btn-primary btn-sm mt-2 w-100" 
+            CommandName="XemChiTiet" 
+            CommandArgument='<%# Eval("MaSach") %>' 
+            OnCommand="btnXemChiTiet_Command" />
+
                         </div>
                     </div>
                 </div>

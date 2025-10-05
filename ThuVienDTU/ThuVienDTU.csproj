@@ -71,17 +71,34 @@
     <Content Include="App_Data\CSDL_log.ldf">
       <DependentUpon>CSDL.mdf</DependentUpon>
     </Content>
+    <Content Include="ChiTietSach.aspx" />
     <Content Include="CSS\css_trangchu.css" />
     <Content Include="DangKy.aspx" />
     <Content Include="DangNhap.aspx" />
+    <Content Include="DanhSachDocGia.aspx" />
+    <Content Include="DanhSachMuon.aspx" />
+    <Content Include="DanhSachSach.aspx" />
     <Content Include="images\books\chi_pheo.jpg" />
     <Content Include="images\books\de_men.jpg" />
     <Content Include="images\books\so_do.jpg" />
     <Content Include="images\books\truyen_kieu.jpg" />
+    <Content Include="LichSuMuon.aspx" />
+    <Content Include="QuanLyThongTinCaNhan.aspx" />
+    <Content Include="TheLoaiSach.aspx" />
+    <Content Include="ThemDocGia.aspx" />
+    <Content Include="ThongKe.aspx" />
     <Content Include="TrangChu.aspx" />
     <Content Include="Web.config" />
+    <Content Include="YeuCauMuonSach.aspx" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ChiTietSach.aspx.cs">
+      <DependentUpon>ChiTietSach.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChiTietSach.aspx.designer.cs">
+      <DependentUpon>ChiTietSach.aspx</DependentUpon>
+    </Compile>
     <Compile Include="DangKy.aspx.cs">
       <DependentUpon>DangKy.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -96,7 +113,43 @@
     <Compile Include="DangNhap.aspx.designer.cs">
       <DependentUpon>DangNhap.aspx</DependentUpon>
     </Compile>
+    <Compile Include="DanhSachDocGia.aspx.cs">
+      <DependentUpon>DanhSachDocGia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DanhSachDocGia.aspx.designer.cs">
+      <DependentUpon>DanhSachDocGia.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DanhSachMuon.aspx.cs">
+      <DependentUpon>DanhSachMuon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DanhSachMuon.aspx.designer.cs">
+      <DependentUpon>DanhSachMuon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DanhSachSach.aspx.cs">
+      <DependentUpon>DanhSachSach.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DanhSachSach.aspx.designer.cs">
+      <DependentUpon>DanhSachSach.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LichSuMuon.aspx.cs">
+      <DependentUpon>LichSuMuon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LichSuMuon.aspx.designer.cs">
+      <DependentUpon>LichSuMuon.aspx</DependentUpon>
+    </Compile>
     <Compile Include="LopKetNoi.cs" />
+    <Compile Include="LopThongKe.cs" />
+    <Compile Include="QuanLyThongTinCaNhan.aspx.cs">
+      <DependentUpon>QuanLyThongTinCaNhan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLyThongTinCaNhan.aspx.designer.cs">
+      <DependentUpon>QuanLyThongTinCaNhan.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Site.Master.cs">
       <DependentUpon>Site.Master</DependentUpon>
@@ -105,12 +158,40 @@
     <Compile Include="Site.Master.designer.cs">
       <DependentUpon>Site.Master</DependentUpon>
     </Compile>
+    <Compile Include="TheLoaiSach.aspx.cs">
+      <DependentUpon>TheLoaiSach.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TheLoaiSach.aspx.designer.cs">
+      <DependentUpon>TheLoaiSach.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ThemDocGia.aspx.cs">
+      <DependentUpon>ThemDocGia.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ThemDocGia.aspx.designer.cs">
+      <DependentUpon>ThemDocGia.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ThongKe.aspx.cs">
+      <DependentUpon>ThongKe.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ThongKe.aspx.designer.cs">
+      <DependentUpon>ThongKe.aspx</DependentUpon>
+    </Compile>
     <Compile Include="TrangChu.aspx.cs">
       <DependentUpon>TrangChu.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="TrangChu.aspx.designer.cs">
       <DependentUpon>TrangChu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="YeuCauMuonSach.aspx.cs">
+      <DependentUpon>YeuCauMuonSach.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="YeuCauMuonSach.aspx.designer.cs">
+      <DependentUpon>YeuCauMuonSach.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
@@ -123,7 +204,9 @@
       <DependentUpon>Web.config</DependentUpon>
     </None>
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <Folder Include="Thủ Thư\" />
+  </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>

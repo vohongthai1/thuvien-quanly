@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Data;
 using System.Web.UI;
+using System.Web.UI.WebControls;
 
 namespace ThuVienDTU
 {
@@ -171,6 +172,16 @@ namespace ThuVienDTU
                     $"alert('Lỗi tìm kiếm: {ex.Message}');", true);
             }
         }
+        protected void btnXemChiTiet_Command(object sender, CommandEventArgs e)
+        {
+            if (e.CommandName == "XemChiTiet")
+            {
+                string maSach = e.CommandArgument.ToString();
+                // Chuyển hướng sang trang chi tiết
+                Response.Redirect("ChiTietSach.aspx?MaSach=" + maSach);
+            }
+        }
+
 
         /// <summary>
         /// Reset về trang chủ ban đầu

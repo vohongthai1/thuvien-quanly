@@ -19,13 +19,13 @@ namespace ThuVienDTU
                 // Nếu không có trong Web.config, dùng connection string mặc định
                 if (string.IsNullOrEmpty(connectionString))
                 {
-                    connectionString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=D:\ThuVien\ThuVienDTU\ThuVienDTU\App_Data\CSDL.mdf;Integrated Security=True";
+                    connectionString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=D:\CS_434_E\ThuVienDTU\ThuVienDTU\ThuVienDTU\App_Data\CSDL.mdf;Integrated Security=True";
                 }
             }
             catch (Exception)
             {
                 // Fallback connection string
-                connectionString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=D:\ThuVien\ThuVienDTU\ThuVienDTU\App_Data\CSDL.mdf;Integrated Security=True";
+                connectionString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=D:\CS_434_E\ThuVienDTU\ThuVienDTU\ThuVienDTU\App_Data\CSDL.mdf;Integrated Security=True";
             }
         }
 

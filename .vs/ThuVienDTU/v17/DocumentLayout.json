@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ThuVienDTU\\ThuVienDTU\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|e:\\thuviendtu\\thuviendtu\\thuviendtu\\dangky.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\dangky.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|e:\\thuviendtu\\thuviendtu\\thuviendtu\\dangky.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\dangky.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|e:\\thuviendtu\\thuviendtu\\thuviendtu\\danhsachsach.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\danhsachsach.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|e:\\thuviendtu\\thuviendtu\\thuviendtu\\quanlythongtincanhan.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\quanlythongtincanhan.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|e:\\thuviendtu\\thuviendtu\\thuviendtu\\yeucaumuonsach.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\yeucaumuonsach.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|e:\\thuviendtu\\thuviendtu\\thuviendtu\\dangnhap.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26240755-9F5B-4D13-BFF0-981F484BC0A8}|ThuVienDTU\\ThuVienDTU.csproj|solutionrelative:thuviendtu\\dangnhap.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 208,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DangKy.aspx.cs",
+              "DocumentMoniker": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\DangKy.aspx.cs",
+              "ToolTip": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx.cs",
+              "RelativeToolTip": "ThuVienDTU\\DangKy.aspx.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:18:37.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DangKy.aspx",
+              "DocumentMoniker": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx",
+              "RelativeDocumentMoniker": "ThuVienDTU\\DangKy.aspx",
+              "ToolTip": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DangKy.aspx",
+              "RelativeToolTip": "ThuVienDTU\\DangKy.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-03T09:18:34.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DanhSachSach.aspx.cs",
+              "DocumentMoniker": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DanhSachSach.aspx.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\DanhSachSach.aspx.cs",
+              "ToolTip": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DanhSachSach.aspx.cs",
+              "RelativeToolTip": "ThuVienDTU\\DanhSachSach.aspx.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:10:38.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "YeuCauMuonSach.aspx.cs",
+              "DocumentMoniker": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\YeuCauMuonSach.aspx.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\YeuCauMuonSach.aspx.cs",
+              "ToolTip": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\YeuCauMuonSach.aspx.cs",
+              "RelativeToolTip": "ThuVienDTU\\YeuCauMuonSach.aspx.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:09:24.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuanLyThongTinCaNhan.aspx.cs",
+              "DocumentMoniker": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\QuanLyThongTinCaNhan.aspx.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\QuanLyThongTinCaNhan.aspx.cs",
+              "ToolTip": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\QuanLyThongTinCaNhan.aspx.cs",
+              "RelativeToolTip": "ThuVienDTU\\QuanLyThongTinCaNhan.aspx.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:44:12.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DangNhap.aspx.cs",
+              "DocumentMoniker": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DangNhap.aspx.cs",
+              "RelativeDocumentMoniker": "ThuVienDTU\\DangNhap.aspx.cs",
+              "ToolTip": "E:\\ThuVienDTU\\ThuVienDTU\\ThuVienDTU\\DangNhap.aspx.cs",
+              "RelativeToolTip": "ThuVienDTU\\DangNhap.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:41:14.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
